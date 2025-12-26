@@ -1,0 +1,42 @@
+# General
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# Node.js (Next.js)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.next/
+dist/
+build/
+.env
+.env.local
+
+# Python (Django)
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+db.sqlite3
+*.pot
+.env
+
+# Flutter
+.dart_tool/
+.packages
+.pub/
+build/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+android/local.properties
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# XAMPP / DB backups
+*.sql
+*.bak
